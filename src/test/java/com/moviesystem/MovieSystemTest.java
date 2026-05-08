@@ -10,7 +10,7 @@ import java.time.Duration;
 public class MovieSystemTest {
 
     private WebDriver driver;
-    private static final String BASE_URL = "http://172.17.0.1:5000";
+    private static final String BASE_URL = "http://44.210.107.195:5000";
     private WebDriverWait wait;
 
     @BeforeClass
